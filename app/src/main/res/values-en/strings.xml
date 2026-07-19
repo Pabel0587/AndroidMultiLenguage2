@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AndroidMultiLanguage</string>
+
+    <string name="title">Welcome</string>
+
+    <string name="description">
+        This application demonstrates multilingual support.
+    </string>
+</resources>
